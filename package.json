@@ -1,0 +1,8 @@
+{
+  "name": "handball-wm-2027-gruppen-guide",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html robots.txt dist/"
+  }
+}
